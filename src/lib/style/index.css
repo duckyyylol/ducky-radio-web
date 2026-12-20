@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap');
+
+:root {
+    --font: "Fira Code";
+    --fallback-font: monospace;
+    --font-style: normal;
+    --line-height: 1.33em;
+
+    --text: #F7F7F7;
+
+    --background: #0E0E0E;
+    --background-layer0: #131313;
+    --background-layer1: #1B1B1B;
+
+    --accent: #C39C34;
+    --accent-op80: #C39C34CC;
+    --accent-op60: #C39C3499;
+    --accent-op40: #C39C3466;
+    --accent-op20: #C39C3433;
+    --accent-op10: #C39C341A;
+    --accent-op5: #C39C340D;
+
+    --border-lg: 16px;
+    --border-md: 8px;
+    --border-sm: 4px;
+}
+
+.font-lighter {
+  font-family: var(--font), var(--fallback-font);
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: var(--font-style);
+  line-height: var(--line-height);
+}
+
+.font-light {
+  font-family: var(--font), var(--fallback-font);
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: var(--font-style);
+  line-height: var(--line-height);
+}
+
+.font-normal {
+  font-family: var(--font), var(--fallback-font);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: var(--font-style);
+  line-height: var(--line-height);
+}
+
+.font-semibold {
+  font-family: var(--font), var(--fallback-font);
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: var(--font-style);
+  line-height: var(--line-height);
+}
+
+.font-bold {
+  font-family: var(--font), var(--fallback-font);
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: var(--font-style);
+  line-height: var(--line-height);
+}
+
+p,h1,h2,h3,h4,h5 {
+    margin: 0;
+}
+
+.italic {
+    font-style: italic;
+}
+
+::selection {
+    background-color: var(--accent);
+    color: var(--text);
+}
+
+.noselect {
+  user-select: none !important;
+}
+
+.sub {
+  font-size: 0.9em;
+  opacity: 0.5;
+}
+
+img {
+    user-select: none;
+}
+
+a {
+    transition: all 0.3s;
+    text-decoration: none;
+    color: var(--text);
+    cursor: pointer;
+
+    &.current {
+        color: var(--accent-op80);
+    }
+
+    &:hover {
+        color: var(--accent);
+    }
+
+}
