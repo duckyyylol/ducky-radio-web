@@ -6,8 +6,9 @@ import {
   ThumbnailSizes,
 } from "discord-component-builder";
 import { DEFAULT_IMAGE_URL } from "$app/env/public";
+import type { RequestHandler } from "@sveltejs/kit";
 
-export const GET = async ({ url }) => {
+export const GET: RequestHandler = async ({ url }) => {
   const radio = new DuckyRadio();
   let container = new EmbedContainerBuilder().setAccentColor(0xc39c34);
 

@@ -1,8 +1,9 @@
 import DuckyRadio, { type HistoricalTrack, type Track } from "#lib/DuckyRadio.ts"
+import type { RequestHandler } from "@sveltejs/kit";
 
 const decode = (str: string): string => decodeURIComponent(str);
 
-export const GET = async ({url}) => {
+export const GET: RequestHandler = async ({url}) => {
   const radio = new DuckyRadio();
   let sorts = ["lastplayed-newest", "lastplayed-oldest", "totalplays-ascending", "totalplays-descending", "title-ascending", "title-descending"];
   let sort: ((a: HistoricalTrack, b: HistoricalTrack) => number) | null = null;

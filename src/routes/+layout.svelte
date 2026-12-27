@@ -85,9 +85,14 @@
         symbol: "music_note"
       },
       {
+        label: "Queue",
+        url: "/queue",
+        symbol: "format_list_bulleted"
+      },
+      {
         label: "Track History",
         url: "/history",
-        symbol: "format_list_bulleted"
+        symbol: "history"
       },
       {
         label: "Docs",
